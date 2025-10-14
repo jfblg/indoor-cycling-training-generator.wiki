@@ -1,8 +1,16 @@
 Welcome to the indoor-cycling-training-generator wiki!
 
-This is my hobby project. I'd like to describe how this project started. 2 years ago I bought smart bike trainer. In the beginning, I trained without any plan, later I started to follow more structured training. To do that I subscribe to paid subscription service https://www.trainerroad.com/. This service generates a training plans for the specific goal you set and the plan addapts as follow it based on your feedback. For example, if you report that you are sick, it will skip some planned trainig sessions and lower intensity on the next one. It's more advanced that just that and in my opinion they provide very valuable targeted training if you are motivated to follow it. Which was not 100% what I could do because of other circumstances. Therefore I cancelled my subscription. On the other hand, I still wanted to have similar training plan. It is OK for me to not have AI assistance and decide on my own how much I reduce my trainings. Because I have some understaing of computers and I can also code a little but (but even better with AI) I quickly realized that it must not be so complicated do create my own trainings. I also have Garmin Edge 830. This device can be paired with the smart bike trainer in so called ergo mode. In the ergo mode, the garmin edge device "dictates" how much resistance the smart trainer should do...
+This project is driven by my personal passion for cycling and my background in development. It began two years ago when I invested in a smart bike trainer to elevate my indoor training.
 
----
+Initially, my training lacked structure. I soon realized the benefits of a planned approach and subscribed to a service like [TrainerRoad](https://www.trainerroad.com/). This platform is excellent; it generates detailed training plans tailored to specific goals, and crucially, it adapts based on user feedback. For instance, if you report sickness or fatigue, the service intelligently skips sessions or adjusts the intensity of future workouts.
+
+While the targeted training was highly valuable, adherence to the rigid schedule proved challenging due to external circumstances. As a result, I cancelled my subscription.
+
+However, the desire for structured training remained. I realized that I was comfortable managing the plan's difficulty myself, without the need for AI assistance. Given my technical background and coding ability, I quickly concluded that creating my own structured workouts shouldn’t be overly complex.
+
+My key piece of hardware is a Garmin Edge 830. This device is capable of pairing with a smart trainer and operating in what's known as Ergo Mode. In this mode, the Garmin Edge device dictates the exact resistance (or wattage) the smart trainer must maintain, providing a highly controlled training environment.
+
+This project is therefore a Python-based application designed to generate the specific .fit files that the Garmin Edge device requires to execute these structured indoor training sessions, effectively allowing me to create and run my own custom training plans.---
 
 My goal is to implement a tool which can generate .fit file for Garmin Edge device.
 The .fit file may serve multiple purposes. I target the 'workout' for indoor cycling. I want to use the tool generate structured workouts with multiple "steps" of different "custom" wattage. The watts can be absolute or % of FTP. 
